@@ -219,22 +219,64 @@ rosterDots.forEach((dot) => {
     });
 });
 
-// 9. Aparición suave escalonada al hacer scroll
+// Gestos táctiles (swipe) en el cilindro 3D de mascotas
+const cylinderViewport = document.getElementById('cylinderViewport');
+if (cylinderViewport) {
+    let startX = 0;
+    let startY = 0;
+    let tracking = false;
+
+    cylinderViewport.addEventListener('pointerdown', (e) => {
+        startX = e.clientX;
+        startY = e.clientY;
+        tracking = true;
+    }, { passive: true });
+
+    cylinderViewport.addEventListener('pointerup', (e) => {
+        if (!tracking) return;
+        tracking = false;
+        const dx = e.clientX - startX;
+        const dy = e.clientY - startY;
+        if (Math.abs(dx) > 42 && Math.abs(dx) > Math.abs(dy)) {
+            if (dx < 0) updateCylinder(currentPetIdx + 1);
+            else updateCylinder(currentPetIdx - 1);
+        }
+    }, { passive: true });
+}
+
+// Micro-interacción táctil en tarjetas al pasar/pulsar con el dedo
+document.querySelectorAll('.touch-card').forEach((card) => {
+    card.addEventListener('pointerdown', () => {
+        card.classList.add('is-touched');
+    }, { passive: true });
+
+    const clearTouch = () => card.classList.remove('is-touched');
+    card.addEventListener('pointerup', clearTouch, { passive: true });
+    card.addEventListener('pointercancel', clearTouch, { passive: true });
+    card.addEventListener('pointerleave', clearTouch, { passive: true });
+});
+
+// 9. Aparición suave escalonada + haz de escaneo al hacer scroll (ideal en móvil)
 const revealItems = document.querySelectorAll('.reveal-item');
 
 if ('IntersectionObserver' in window) {
+    const isMobile = window.innerWidth <= 768;
     const observer = new IntersectionObserver(
         (entries) => {
             entries.forEach((entry, idx) => {
                 if (entry.isIntersecting) {
+                    const el = entry.target;
                     setTimeout(() => {
-                        entry.target.classList.add('is-visible');
-                    }, idx * 70);
-                    observer.unobserve(entry.target);
+                        el.classList.add('is-visible');
+                        el.classList.remove('is-scanning');
+                        void el.offsetWidth;
+                        el.classList.add('is-scanning');
+                    }, isMobile ? idx * 35 : idx * 70);
+                    observer.unobserve(el);
                 }
             });
         },
-        { threshold: 0.1 }
+        { threshold: isMobile ? 0.06 : 0.12 }
     );
 
     revealItems.forEach((el) => observer.observe(el));
