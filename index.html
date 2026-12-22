@@ -14,6 +14,7 @@
     <link rel="stylesheet" href="css/styles.css">
 </head>
 <body id="top">
+    <div class="global-scan-bar" aria-hidden="true"></div>
     <div class="main-container">
 
         <!-- ================= NAVBAR ================= -->
@@ -46,11 +47,21 @@
         </header>
 
         <!-- ================= HERO SECTION ================= -->
-        <section id="inicio" class="hero-section">
+        <section id="inicio" class="hero-section epic-hero">
+            <div class="hero-grid-fx" aria-hidden="true"></div>
             <div class="hero-left">
-                <h1 class="hero-title">SORAYA<br>TERÁN<br>PÉREZ</h1>
+                <div class="hero-live-pill">
+                    <span class="live-dot"></span>
+                    <span>SYS.SCAN // READY — BUILD 2026</span>
+                </div>
 
-                <p class="hero-subtitle">Desarrolladora Web Junior · Diseño y desarrollo web</p>
+                <h1 class="hero-title epic-title">
+                    <span class="hero-line">DESARROLLO</span>
+                    <span class="hero-line accent-line">EXPERIENCIAS</span>
+                    <span class="hero-line">DIGITALES</span>
+                </h1>
+
+                <p class="hero-subtitle">Soraya Terán Pérez · Desarrolladora Web Junior · Diseño y desarrollo web</p>
 
                 <div class="hero-actions">
                     <div class="cta-buttons">
@@ -119,8 +130,9 @@
         <section id="proyectos" class="section-block reveal-section">
             <div class="section-header-row">
                 <h2 class="section-heading">PROYECTOS</h2>
+                <span class="section-hud-badge">DRAG / SWIPE READY</span>
             </div>
-            <div class="full-divider"></div>
+            <div class="full-divider hud-divider"></div>
 
             <div class="dossiers-list">
                 <!-- EXPEDIENTE 01: WORDPRESS -->
@@ -312,9 +324,9 @@
         <section id="sobre-mi" class="section-block reveal-section">
             <div class="section-header-row">
                 <h2 class="section-heading">SOBRE MÍ // PERFIL</h2>
-                <span class="section-subtag">// ORBITA OPERADOR, STACK DESLIZABLE &amp; CILINDRO K9</span>
+                <span class="section-subtag">// ORBITA OPERADOR</span>
             </div>
-            <div class="full-divider"></div>
+            <div class="full-divider hud-divider"></div>
 
             <!-- BLOQUE GRANDE PRINCIPAL: FONDO GALÁCTICO + ANIMACIÓN DE ONDA EN NOMBRE -->
             <div class="about-main-wrapper reveal-item touch-card">
@@ -388,13 +400,13 @@
                 </div>
             </div>
 
-            <!-- FRANJA DE TECNOLOGÍAS COMPACTA CON SLIDER DE FLECHAS -->
+            <!-- FRANJA DE TECNOLOGÍAS COMPACTA CON SLIDER INFINITO -->
             <div id="stack" class="stack-strip-wrapper reveal-item">
                 <div class="stack-strip-border">
                     <div class="stack-strip-card">
                         <div class="stack-strip-header">
                             <span>SYSTEM // STACK &amp; HERRAMIENTAS</span>
-                            <span id="stackCounter">01 - 04 / 06</span>
+                            <span id="stackCounter">LOOP // 06</span>
                         </div>
 
                         <div class="slider-shell">
@@ -445,14 +457,14 @@
                     <div class="crew-box cosmos-pets-bg">
                         <div class="crew-header">
                             <div>
-                                <span class="crew-tag">// STARFLEET_K9_CYLINDER — LO MÁS IMPORTANTE EN TIERRA</span>
+                                <span class="crew-tag">// STARFLEET_K9_CYLINDER</span>
                                 <h3>PATRULLA CANINA</h3>
                             </div>
                             <span id="petCounter" class="crew-status">[ PLAYER 01 / 03 ]</span>
                         </div>
 
                         <p class="crew-intro">
-                            Más allá del código y las pantallas, mi patrulla canina es lo más importante para mí: mi refugio, mi alegría diaria y quienes me acompañan en cada momento. Pasa las fichas con las flechas o deslizando con el dedo para ver cómo giran en el cilindro.
+                            Mi refugio, mi alegría diaria y quienes me acompañan en cada momento. Desliza con el dedo o usa las flechas para rotar el cilindro.
                         </p>
 
                         <div class="char-select-arena">
@@ -466,31 +478,14 @@
                                             <span>UNIT // K9-01</span>
                                             <span>READY // P1</span>
                                         </div>
-
-                                        <div class="char-portrait-frame">
+                                        <div class="char-portrait-frame compact-frame">
                                             <div class="char-scan" aria-hidden="true"></div>
-                                            <img src="img/perro-1.png" alt="Ficha grande de mascota 01">
+                                            <img src="img/perro-1.png" alt="Ficha de mascota 01">
                                         </div>
-
                                         <div class="char-details">
-                                            <div class="char-class-tag">[ CLASE: OFICIAL DE MORAL &amp; SIESTA ]</div>
+                                            <div class="char-class-tag">[ MORAL &amp; SIESTA ]</div>
                                             <h4>COMPAÑERO 01</h4>
-                                            <p class="char-bio">
-                                                Guardia de sofá y especialista en bajar pulsaciones cuando el código se pone exigente.
-                                            </p>
-
-                                            <div class="char-meter-group">
-                                                <div class="char-meter">
-                                                    <span>MORAL</span>
-                                                    <div class="meter-bar"><div class="meter-fill" style="width: 100%;"></div></div>
-                                                    <strong>MAX</strong>
-                                                </div>
-                                                <div class="char-meter">
-                                                    <span>TURBO</span>
-                                                    <div class="meter-bar"><div class="meter-fill" style="width: 88%;"></div></div>
-                                                    <strong>88%</strong>
-                                                </div>
-                                            </div>
+                                            <p class="char-bio">Guardia de sofá y especialista en bajar pulsaciones.</p>
                                         </div>
                                     </article>
 
@@ -500,31 +495,14 @@
                                             <span>UNIT // K9-02</span>
                                             <span>READY // P2</span>
                                         </div>
-
-                                        <div class="char-portrait-frame">
+                                        <div class="char-portrait-frame compact-frame">
                                             <div class="char-scan" aria-hidden="true"></div>
-                                            <img src="img/perro-2.png" alt="Ficha grande de mascota 02">
+                                            <img src="img/perro-2.png" alt="Ficha de mascota 02">
                                         </div>
-
                                         <div class="char-details">
-                                            <div class="char-class-tag">[ CLASE: SCOUT &amp; RADAR DE PASEOS ]</div>
+                                            <div class="char-class-tag">[ RADAR DE PASEOS ]</div>
                                             <h4>COMPAÑERO 02</h4>
-                                            <p class="char-bio">
-                                                Detecta el fin de cada jornada a la velocidad de la luz y activa el modo aventura y paseo.
-                                            </p>
-
-                                            <div class="char-meter-group">
-                                                <div class="char-meter">
-                                                    <span>RADAR</span>
-                                                    <div class="meter-bar"><div class="meter-fill" style="width: 99%;"></div></div>
-                                                    <strong>99%</strong>
-                                                </div>
-                                                <div class="char-meter">
-                                                    <span>ENERGÍA</span>
-                                                    <div class="meter-bar"><div class="meter-fill" style="width: 95%;"></div></div>
-                                                    <strong>95%</strong>
-                                                </div>
-                                            </div>
+                                            <p class="char-bio">Detecta el fin de jornada y activa el modo aventura.</p>
                                         </div>
                                     </article>
 
@@ -534,31 +512,14 @@
                                             <span>UNIT // K9-03</span>
                                             <span>READY // P3</span>
                                         </div>
-
-                                        <div class="char-portrait-frame">
+                                        <div class="char-portrait-frame compact-frame">
                                             <div class="char-scan" aria-hidden="true"></div>
-                                            <img src="img/perro-3.png" alt="Ficha grande de mascota 03">
+                                            <img src="img/perro-3.png" alt="Ficha de mascota 03">
                                         </div>
-
                                         <div class="char-details">
-                                            <div class="char-class-tag">[ CLASE: COPILOTO DE GUARDIA ]</div>
+                                            <div class="char-class-tag">[ COPILOTO DE GUARDIA ]</div>
                                             <h4>COMPAÑERO 03</h4>
-                                            <p class="char-bio">
-                                                Compañero fiel en cada rutina, siempre listo para recibirte con entusiasmo y lealtad total.
-                                            </p>
-
-                                            <div class="char-meter-group">
-                                                <div class="char-meter">
-                                                    <span>LEALTAD</span>
-                                                    <div class="meter-bar"><div class="meter-fill" style="width: 100%;"></div></div>
-                                                    <strong>S+</strong>
-                                                </div>
-                                                <div class="char-meter">
-                                                    <span>CALMA</span>
-                                                    <div class="meter-bar"><div class="meter-fill" style="width: 92%;"></div></div>
-                                                    <strong>92%</strong>
-                                                </div>
-                                            </div>
+                                            <p class="char-bio">Compañero fiel en cada rutina, siempre listo.</p>
                                         </div>
                                     </article>
                                 </div>
@@ -582,19 +543,33 @@
 
                             <div class="hobbies-grid">
                                 <article class="hobby-card hobby-purple touch-card">
+                                    <div class="hobby-img-wrap">
+                                        <img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 220'><rect width='400' height='220' fill='%231B142C'/><circle cx='300' cy='65' r='55' fill='%237B4BB1' opacity='0.55'/><path d='M45 175 Q140 55 230 140 T365 65' stroke='%23E5B239' stroke-width='5' fill='none' stroke-linecap='round'/><circle cx='120' cy='115' r='16' fill='%23E68A2E'/></svg>" alt="Ilustración y dibujo">
+                                        <span class="hobby-scan" aria-hidden="true"></span>
+                                    </div>
                                     <span class="hobby-tag">HOBBY // 01</span>
                                     <h5>DIBUJO</h5>
-                                    <p>Ilustración, bocetos y soltar mano para entrenar la mirada visual y la composición.</p>
+                                    <p>Bocetos, tinta y composición para entrenar la mirada visual.</p>
                                 </article>
+
                                 <article class="hobby-card hobby-orange touch-card">
+                                    <div class="hobby-img-wrap">
+                                        <img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 220'><rect width='400' height='220' fill='%23151B2B'/><rect x='55' y='50' width='290' height='120' rx='22' fill='%2325314D' stroke='%23E68A2E' stroke-width='4'/><circle cx='125' cy='110' r='22' fill='%23E5B239'/><circle cx='275' cy='95' r='10' fill='%237B4BB1'/><circle cx='298' cy='122' r='10' fill='%235B86A6'/></svg>" alt="Videojuegos y HUD">
+                                        <span class="hobby-scan" aria-hidden="true"></span>
+                                    </div>
                                     <span class="hobby-tag">HOBBY // 02</span>
                                     <h5>VIDEOJUEGOS</h5>
-                                    <p>HUDs, narrativa interactiva, ritmo y mecánicas que inspiran cómo pienso las interfaces.</p>
+                                    <p>HUDs, ritmo y mecánicas que inspiran cómo diseño interfaces.</p>
                                 </article>
+
                                 <article class="hobby-card hobby-blue touch-card">
+                                    <div class="hobby-img-wrap">
+                                        <img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 220'><rect width='400' height='220' fill='%2314202B'/><rect x='60' y='45' width='120' height='130' fill='%235B86A6' opacity='0.8'/><rect x='200' y='45' width='140' height='60' fill='%23E5B239' opacity='0.85'/><rect x='200' y='120' width='140' height='55' fill='%237B4BB1' opacity='0.85'/></svg>" alt="Diseño visual y sistemas">
+                                        <span class="hobby-scan" aria-hidden="true"></span>
+                                    </div>
                                     <span class="hobby-tag">HOBBY // 03</span>
                                     <h5>DISEÑO</h5>
-                                    <p>Tipografía, color, sistemas modulares y cuidado por el detalle en cada pantalla.</p>
+                                    <p>Tipografía, color y sistemas modulares con mucho detalle.</p>
                                 </article>
                             </div>
                         </div>
@@ -609,7 +584,7 @@
                 <h2 class="section-heading">CONTACTO // CONEXIÓN</h2>
                 <span class="section-subtag">// OPEN A NEW CHANNEL</span>
             </div>
-            <div class="full-divider"></div>
+            <div class="full-divider hud-divider"></div>
 
             <div class="contact-grid">
                 <!-- IZQUIERDA: CANALES -->
