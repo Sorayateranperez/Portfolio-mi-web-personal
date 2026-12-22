@@ -22,7 +22,7 @@
                 <div class="brand-title">SORAYA TERÁN PÉREZ</div>
                 <div class="brand-sub">
                     <strong>Desarrolladora Web Junior</strong>
-                    <span>[ CFGS Desarrollo de Aplicaciones Web ]</span>
+                    <span>// PORTFOLIO WEB &amp; DESARROLLO FRONT-END</span>
                 </div>
             </div>
 
@@ -48,13 +48,9 @@
         <!-- ================= HERO SECTION ================= -->
         <section id="inicio" class="hero-section">
             <div class="hero-left">
-                <div class="section-tag">// PORTFOLIO WEB &amp; DESARROLLO FRONT-END</div>
-                <div class="divider-line"></div>
-
                 <h1 class="hero-title">SORAYA<br>TERÁN<br>PÉREZ</h1>
 
                 <p class="hero-subtitle">Desarrolladora Web Junior · Diseño y desarrollo web</p>
-                <p class="hero-code">[ HTML5 · CSS3 · JAVASCRIPT · WORDPRESS · DRUPAL ]</p>
 
                 <div class="hero-actions">
                     <div class="cta-buttons">
@@ -81,7 +77,7 @@
 
             <!-- TARJETA AVATAR HUD -->
             <div class="hero-right">
-                <div class="id-card-outer">
+                <div class="id-card-outer touch-card">
                     <div class="id-card-inner">
                         <div class="id-header">
                             <span>ID: STP-01</span>
@@ -119,17 +115,16 @@
             </div>
         </section>
 
-        <!-- ================= PROYECTOS // EXPEDIENTES ================= -->
+        <!-- ================= PROYECTOS ================= -->
         <section id="proyectos" class="section-block reveal-section">
             <div class="section-header-row">
-                <h2 class="section-heading">PROYECTOS // EXPEDIENTES</h2>
-                <span class="section-subtag">// DESGLOSE TÉCNICO, TELEMETRÍA &amp; DEMOS</span>
+                <h2 class="section-heading">PROYECTOS</h2>
             </div>
             <div class="full-divider"></div>
 
             <div class="dossiers-list">
                 <!-- EXPEDIENTE 01: WORDPRESS -->
-                <article id="exp-wordpress" class="dossier-wrapper dossier-theme-purple reveal-item">
+                <article id="exp-wordpress" class="dossier-wrapper dossier-theme-purple reveal-item touch-card">
                     <div class="folder-tab tab-purple">ARCHIVE // 01</div>
                     <div class="dossier-border">
                         <div class="dossier-card">
@@ -190,7 +185,7 @@
                 </article>
 
                 <!-- EXPEDIENTE 02: CÓDIGO PROPIO -->
-                <article id="exp-codigo" class="dossier-wrapper dossier-theme-blue reveal-item">
+                <article id="exp-codigo" class="dossier-wrapper dossier-theme-blue reveal-item touch-card">
                     <div class="folder-tab tab-blue">ARCHIVE // 02</div>
                     <div class="dossier-border">
                         <div class="dossier-card">
@@ -251,7 +246,7 @@
                 </article>
 
                 <!-- EXPEDIENTE 03: DRUPAL -->
-                <article id="exp-drupal" class="dossier-wrapper dossier-theme-yellow reveal-item">
+                <article id="exp-drupal" class="dossier-wrapper dossier-theme-yellow reveal-item touch-card">
                     <div class="folder-tab tab-yellow">ARCHIVE // 03</div>
                     <div class="dossier-border">
                         <div class="dossier-card">
@@ -322,7 +317,7 @@
             <div class="full-divider"></div>
 
             <!-- BLOQUE GRANDE PRINCIPAL: FONDO GALÁCTICO + ANIMACIÓN DE ONDA EN NOMBRE -->
-            <div class="about-main-wrapper reveal-item">
+            <div class="about-main-wrapper reveal-item touch-card">
                 <div class="folder-tab tab-orange">OPERATOR // 01 — ORBITA PERSONAL</div>
                 <div class="about-main-border">
                     <div class="about-main-card galaxy-profile-bg">
@@ -431,10 +426,10 @@
                                     <h4>Git / GitHub</h4>
                                     <p>VERSIONES &amp; PAGES</p>
                                 </div>
-                                <div class="mini-stack-card accent-purple">
+                                <div class="mini-stack-card accent-yellow">
                                     <span class="mini-num">06</span>
-                                    <h4>Figma</h4>
-                                    <p>WIREFRAMES &amp; UI</p>
+                                    <h4>PHP</h4>
+                                    <p>LÓGICA &amp; CMS</p>
                                 </div>
                             </div>
 
@@ -444,26 +439,26 @@
                 </div>
             </div>
 
-            <!-- PATRULLA CANINA: CARRUSEL CILÍNDRICO 3D CON FICHA GRANDE EN PRIMERA PLANA -->
+            <!-- PATRULLA CANINA + UN POCO MÁS SOBRE MÍ -->
             <div class="crew-box-wrapper reveal-item">
                 <div class="crew-box-border">
                     <div class="crew-box cosmos-pets-bg">
                         <div class="crew-header">
                             <div>
                                 <span class="crew-tag">// STARFLEET_K9_CYLINDER — LO MÁS IMPORTANTE EN TIERRA</span>
-                                <h3>PATRULLA CANINA // ROTOR DE UNIDADES</h3>
+                                <h3>PATRULLA CANINA</h3>
                             </div>
                             <span id="petCounter" class="crew-status">[ PLAYER 01 / 03 ]</span>
                         </div>
 
                         <p class="crew-intro">
-                            Más allá del código y las pantallas, mi patrulla canina es lo más importante para mí: mi refugio, mi alegría diaria y quienes me acompañan en cada momento. Pasa las fichas con las flechas para ver cómo giran en el cilindro y pasan a primera plana.
+                            Más allá del código y las pantallas, mi patrulla canina es lo más importante para mí: mi refugio, mi alegría diaria y quienes me acompañan en cada momento. Pasa las fichas con las flechas o deslizando con el dedo para ver cómo giran en el cilindro.
                         </p>
 
                         <div class="char-select-arena">
                             <button type="button" id="petPrevBtn" class="char-arrow-btn" aria-label="Anterior mascota">←</button>
 
-                            <div class="cylinder-viewport">
+                            <div id="cylinderViewport" class="cylinder-viewport" aria-roledescription="carrusel cilíndrico">
                                 <div id="petsCylinder" class="cylinder-stage">
                                     <!-- FICHA 01 -->
                                     <article class="char-sheet theme-p" data-index="0">
@@ -577,6 +572,32 @@
                             <button type="button" class="roster-dot" data-pet-index="1">02</button>
                             <button type="button" class="roster-dot" data-pet-index="2">03</button>
                         </div>
+
+                        <!-- SUBSECCIÓN: UN POCO MÁS SOBRE MÍ -->
+                        <div class="extra-about-block">
+                            <div class="extra-about-head">
+                                <span class="crew-tag">// SIDE_QUESTS &amp; AFICIONES</span>
+                                <h4>UN POCO MÁS SOBRE MÍ</h4>
+                            </div>
+
+                            <div class="hobbies-grid">
+                                <article class="hobby-card hobby-purple touch-card">
+                                    <span class="hobby-tag">HOBBY // 01</span>
+                                    <h5>DIBUJO</h5>
+                                    <p>Ilustración, bocetos y soltar mano para entrenar la mirada visual y la composición.</p>
+                                </article>
+                                <article class="hobby-card hobby-orange touch-card">
+                                    <span class="hobby-tag">HOBBY // 02</span>
+                                    <h5>VIDEOJUEGOS</h5>
+                                    <p>HUDs, narrativa interactiva, ritmo y mecánicas que inspiran cómo pienso las interfaces.</p>
+                                </article>
+                                <article class="hobby-card hobby-blue touch-card">
+                                    <span class="hobby-tag">HOBBY // 03</span>
+                                    <h5>DISEÑO</h5>
+                                    <p>Tipografía, color, sistemas modulares y cuidado por el detalle en cada pantalla.</p>
+                                </article>
+                            </div>
+                        </div>
                     </div>
                 </div>
             </div>
@@ -656,33 +677,4 @@
                             </div>
 
                             <div class="form-field">
-                                <label for="mensaje">03 / MENSAJE</label>
-                                <textarea id="mensaje" name="mensaje" rows="4" placeholder="Cuéntame en qué estás pensando..." required></textarea>
-                            </div>
-
-                            <button type="submit" class="btn-submit-hud">
-                                <span>ENVIAR</span>
-                                <span>↗</span>
-                            </button>
-
-                            <p id="formFeedback" class="form-footer-note">// GRACIAS POR LLEGAR HASTA AQUÍ</p>
-                        </form>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- ================= FOOTER ================= -->
-        <footer class="site-footer">
-            <div class="footer-line"></div>
-            <div class="footer-bar">
-                <span>SORAYA TERÁN PÉREZ // 2026</span>
-                <a href="#top" class="back-to-top">VOLVER ARRIBA ↑</a>
-            </div>
-        </footer>
-
-    </div>
-
-    <script src="js/main.js"></script>
-</body>
-</html>
+                                <label for="mensaje">03 / MENSA
