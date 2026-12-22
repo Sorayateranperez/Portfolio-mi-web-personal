@@ -14,7 +14,11 @@
     <link rel="stylesheet" href="css/styles.css">
 </head>
 <body id="top">
-    <div class="global-scan-bar" aria-hidden="true"></div>
+    <!-- Barra de flujo gruesa con chispas -->
+    <div class="global-scan-bar" aria-hidden="true">
+        <span class="spark-trail"></span>
+    </div>
+
     <div class="main-container">
 
         <!-- ================= NAVBAR ================= -->
@@ -320,7 +324,7 @@
             </div>
         </section>
 
-        <!-- ================= SOBRE MÍ // PERFIL GALÁCTICO, STACK & CILINDRO K9 ================= -->
+        <!-- ================= SOBRE MÍ // PERFIL GALÁCTICO, STACK & UN POCO MÁS ================= -->
         <section id="sobre-mi" class="section-block reveal-section">
             <div class="section-header-row">
                 <h2 class="section-heading">SOBRE MÍ // PERFIL</h2>
@@ -451,20 +455,20 @@
                 </div>
             </div>
 
-            <!-- PATRULLA CANINA + UN POCO MÁS SOBRE MÍ -->
+            <!-- UN POCO MÁS SOBRE MÍ (CON PATRULLA CANINA PEQUEÑA Y GIRADA + AFICIONES) -->
             <div class="crew-box-wrapper reveal-item">
                 <div class="crew-box-border">
                     <div class="crew-box cosmos-pets-bg">
                         <div class="crew-header">
                             <div>
-                                <span class="crew-tag">// STARFLEET_K9_CYLINDER</span>
-                                <h3>PATRULLA CANINA</h3>
+                                <span class="crew-tag">// SIDE_QUESTS, ORBITA &amp; K9</span>
+                                <h3>UN POCO MÁS SOBRE MÍ</h3>
                             </div>
-                            <span id="petCounter" class="crew-status">[ PLAYER 01 / 03 ]</span>
+                            <span id="petCounter" class="crew-status">[ K9 01 / 03 ]</span>
                         </div>
 
                         <p class="crew-intro">
-                            Mi refugio, mi alegría diaria y quienes me acompañan en cada momento. Desliza con el dedo o usa las flechas para rotar el cilindro.
+                            Mi patrulla canina es lo más importante en tierra, y fuera del código me recargo dibujando, jugando y cuidando el diseño. Desliza con el dedo o usa las flechas para girar el cilindro.
                         </p>
 
                         <div class="char-select-arena">
@@ -478,7 +482,7 @@
                                             <span>UNIT // K9-01</span>
                                             <span>READY // P1</span>
                                         </div>
-                                        <div class="char-portrait-frame compact-frame">
+                                        <div class="char-portrait-frame tilted-pet-frame">
                                             <div class="char-scan" aria-hidden="true"></div>
                                             <img src="img/perro-1.png" alt="Ficha de mascota 01">
                                         </div>
@@ -495,7 +499,7 @@
                                             <span>UNIT // K9-02</span>
                                             <span>READY // P2</span>
                                         </div>
-                                        <div class="char-portrait-frame compact-frame">
+                                        <div class="char-portrait-frame tilted-pet-frame">
                                             <div class="char-scan" aria-hidden="true"></div>
                                             <img src="img/perro-2.png" alt="Ficha de mascota 02">
                                         </div>
@@ -512,7 +516,7 @@
                                             <span>UNIT // K9-03</span>
                                             <span>READY // P3</span>
                                         </div>
-                                        <div class="char-portrait-frame compact-frame">
+                                        <div class="char-portrait-frame tilted-pet-frame">
                                             <div class="char-scan" aria-hidden="true"></div>
                                             <img src="img/perro-3.png" alt="Ficha de mascota 03">
                                         </div>
@@ -534,15 +538,11 @@
                             <button type="button" class="roster-dot" data-pet-index="2">03</button>
                         </div>
 
-                        <!-- SUBSECCIÓN: UN POCO MÁS SOBRE MÍ -->
+                        <!-- AFICIONES CON IMAGEN Y ANIMACIÓN HUD -->
                         <div class="extra-about-block">
-                            <div class="extra-about-head">
-                                <span class="crew-tag">// SIDE_QUESTS &amp; AFICIONES</span>
-                                <h4>UN POCO MÁS SOBRE MÍ</h4>
-                            </div>
-
                             <div class="hobbies-grid">
                                 <article class="hobby-card hobby-purple touch-card">
+                                    <div class="hobby-shine" aria-hidden="true"></div>
                                     <div class="hobby-img-wrap">
                                         <img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 220'><rect width='400' height='220' fill='%231B142C'/><circle cx='300' cy='65' r='55' fill='%237B4BB1' opacity='0.55'/><path d='M45 175 Q140 55 230 140 T365 65' stroke='%23E5B239' stroke-width='5' fill='none' stroke-linecap='round'/><circle cx='120' cy='115' r='16' fill='%23E68A2E'/></svg>" alt="Ilustración y dibujo">
                                         <span class="hobby-scan" aria-hidden="true"></span>
@@ -553,6 +553,7 @@
                                 </article>
 
                                 <article class="hobby-card hobby-orange touch-card">
+                                    <div class="hobby-shine" aria-hidden="true"></div>
                                     <div class="hobby-img-wrap">
                                         <img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 220'><rect width='400' height='220' fill='%23151B2B'/><rect x='55' y='50' width='290' height='120' rx='22' fill='%2325314D' stroke='%23E68A2E' stroke-width='4'/><circle cx='125' cy='110' r='22' fill='%23E5B239'/><circle cx='275' cy='95' r='10' fill='%237B4BB1'/><circle cx='298' cy='122' r='10' fill='%235B86A6'/></svg>" alt="Videojuegos y HUD">
                                         <span class="hobby-scan" aria-hidden="true"></span>
@@ -563,6 +564,7 @@
                                 </article>
 
                                 <article class="hobby-card hobby-blue touch-card">
+                                    <div class="hobby-shine" aria-hidden="true"></div>
                                     <div class="hobby-img-wrap">
                                         <img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 220'><rect width='400' height='220' fill='%2314202B'/><rect x='60' y='45' width='120' height='130' fill='%235B86A6' opacity='0.8'/><rect x='200' y='45' width='140' height='60' fill='%23E5B239' opacity='0.85'/><rect x='200' y='120' width='140' height='55' fill='%237B4BB1' opacity='0.85'/></svg>" alt="Diseño visual y sistemas">
                                         <span class="hobby-scan" aria-hidden="true"></span>
