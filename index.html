@@ -92,7 +92,7 @@
 
             <!-- TARJETA AVATAR HUD -->
             <div class="hero-right">
-                <div class="id-card-outer touch-card">
+                <div class="id-card-outer touch-card hero-tilt-card">
                     <div class="id-card-inner">
                         <div class="id-header">
                             <span>ID: STP-01</span>
@@ -332,7 +332,7 @@
             </div>
             <div class="full-divider hud-divider"></div>
 
-            <!-- BLOQUE GRANDE PRINCIPAL: FONDO GALÁCTICO + ANIMACIÓN DE ONDA EN NOMBRE -->
+            <!-- BLOQUE GRANDE PRINCIPAL -->
             <div class="about-main-wrapper reveal-item touch-card">
                 <div class="folder-tab tab-orange">OPERATOR // 01 — ORBITA PERSONAL</div>
                 <div class="about-main-border">
@@ -404,7 +404,7 @@
                 </div>
             </div>
 
-            <!-- FRANJA DE TECNOLOGÍAS COMPACTA CON SLIDER INFINITO -->
+            <!-- FRANJA DE TECNOLOGÍAS CON SLIDER INFINITO -->
             <div id="stack" class="stack-strip-wrapper reveal-item">
                 <div class="stack-strip-border">
                     <div class="stack-strip-card">
@@ -455,7 +455,7 @@
                 </div>
             </div>
 
-            <!-- UN POCO MÁS SOBRE MÍ (CON PATRULLA CANINA PEQUEÑA Y GIRADA + AFICIONES) -->
+            <!-- UN POCO MÁS SOBRE MÍ (CILINDRO DE 6 MASCOTAS + AFICIONES INTERACTIVAS) -->
             <div class="crew-box-wrapper reveal-item">
                 <div class="crew-box-border">
                     <div class="crew-box cosmos-pets-bg">
@@ -464,11 +464,11 @@
                                 <span class="crew-tag">// SIDE_QUESTS, ORBITA &amp; K9</span>
                                 <h3>UN POCO MÁS SOBRE MÍ</h3>
                             </div>
-                            <span id="petCounter" class="crew-status">[ K9 01 / 03 ]</span>
+                            <span id="petCounter" class="crew-status">[ UNIT 01 / 06 ]</span>
                         </div>
 
                         <p class="crew-intro">
-                            Mi patrulla canina es lo más importante en tierra, y fuera del código me recargo dibujando, jugando y cuidando el diseño. Desliza con el dedo o usa las flechas para girar el cilindro.
+                            Mi patrulla canina y mis compañeros animales son lo más importante en tierra. Desliza con el dedo o usa las flechas para girar el cilindro, y pulsa las tarjetas de abajo para activar sus animaciones.
                         </p>
 
                         <div class="char-select-arena">
@@ -476,15 +476,12 @@
 
                             <div id="cylinderViewport" class="cylinder-viewport" aria-roledescription="carrusel cilíndrico">
                                 <div id="petsCylinder" class="cylinder-stage">
-                                    <!-- FICHA 01 -->
+                                    <!-- 01 -->
                                     <article class="char-sheet theme-p" data-index="0">
-                                        <div class="char-top-strip">
-                                            <span>UNIT // K9-01</span>
-                                            <span>READY // P1</span>
-                                        </div>
+                                        <div class="char-top-strip"><span>UNIT // K9-01</span><span>READY // P1</span></div>
                                         <div class="char-portrait-frame tilted-pet-frame">
                                             <div class="char-scan" aria-hidden="true"></div>
-                                            <img src="img/perro-1.png" alt="Ficha de mascota 01">
+                                            <img src="img/perro-1.png" alt="Mascota 01">
                                         </div>
                                         <div class="char-details">
                                             <div class="char-class-tag">[ MORAL &amp; SIESTA ]</div>
@@ -493,15 +490,12 @@
                                         </div>
                                     </article>
 
-                                    <!-- FICHA 02 -->
+                                    <!-- 02 -->
                                     <article class="char-sheet theme-y" data-index="1">
-                                        <div class="char-top-strip">
-                                            <span>UNIT // K9-02</span>
-                                            <span>READY // P2</span>
-                                        </div>
+                                        <div class="char-top-strip"><span>UNIT // K9-02</span><span>READY // P2</span></div>
                                         <div class="char-portrait-frame tilted-pet-frame">
                                             <div class="char-scan" aria-hidden="true"></div>
-                                            <img src="img/perro-2.png" alt="Ficha de mascota 02">
+                                            <img src="img/perro-2.png" alt="Mascota 02">
                                         </div>
                                         <div class="char-details">
                                             <div class="char-class-tag">[ RADAR DE PASEOS ]</div>
@@ -510,20 +504,59 @@
                                         </div>
                                     </article>
 
-                                    <!-- FICHA 03 -->
+                                    <!-- 03 -->
                                     <article class="char-sheet theme-b" data-index="2">
-                                        <div class="char-top-strip">
-                                            <span>UNIT // K9-03</span>
-                                            <span>READY // P3</span>
-                                        </div>
+                                        <div class="char-top-strip"><span>UNIT // K9-03</span><span>READY // P3</span></div>
                                         <div class="char-portrait-frame tilted-pet-frame">
                                             <div class="char-scan" aria-hidden="true"></div>
-                                            <img src="img/perro-3.png" alt="Ficha de mascota 03">
+                                            <img src="img/perro-3.png" alt="Mascota 03">
                                         </div>
                                         <div class="char-details">
                                             <div class="char-class-tag">[ COPILOTO DE GUARDIA ]</div>
                                             <h4>COMPAÑERO 03</h4>
                                             <p class="char-bio">Compañero fiel en cada rutina, siempre listo.</p>
+                                        </div>
+                                    </article>
+
+                                    <!-- 04 -->
+                                    <article class="char-sheet theme-p" data-index="3">
+                                        <div class="char-top-strip"><span>UNIT // FX-04</span><span>READY // P4</span></div>
+                                        <div class="char-portrait-frame tilted-pet-frame">
+                                            <div class="char-scan" aria-hidden="true"></div>
+                                            <img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 320 180'><rect width='320' height='180' fill='%23231C3A'/><circle cx='160' cy='90' r='52' fill='%23E68A2E'/><circle cx='140' cy='80' r='7' fill='%23141414'/><circle cx='180' cy='80' r='7' fill='%23141414'/><polygon points='160,96 150,108 170,108' fill='%23141414'/></svg>" alt="Compañero felino 04">
+                                        </div>
+                                        <div class="char-details">
+                                            <div class="char-class-tag">[ SIGILO &amp; TECLADO ]</div>
+                                            <h4>COMPAÑERO 04</h4>
+                                            <p class="char-bio">Revisor oficial de commits y siestas solares.</p>
+                                        </div>
+                                    </article>
+
+                                    <!-- 05 -->
+                                    <article class="char-sheet theme-y" data-index="4">
+                                        <div class="char-top-strip"><span>UNIT // OW-05</span><span>READY // P5</span></div>
+                                        <div class="char-portrait-frame tilted-pet-frame">
+                                            <div class="char-scan" aria-hidden="true"></div>
+                                            <img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 320 180'><rect width='320' height='180' fill='%23182230'/><circle cx='160' cy='92' r='48' fill='%23E5B239'/><circle cx='142' cy='84' r='13' fill='%23141414'/><circle cx='178' cy='84' r='13' fill='%23141414'/><circle cx='142' cy='84' r='5' fill='%23FFFFFF'/><circle cx='178' cy='84' r='5' fill='%23FFFFFF'/></svg>" alt="Compañero nocturno 05">
+                                        </div>
+                                        <div class="char-details">
+                                            <div class="char-class-tag">[ RADAR NOCTURNO ]</div>
+                                            <h4>COMPAÑERO 05</h4>
+                                            <p class="char-bio">Vigía de madrugada cuando se pulen los CSS.</p>
+                                        </div>
+                                    </article>
+
+                                    <!-- 06 -->
+                                    <article class="char-sheet theme-b" data-index="5">
+                                        <div class="char-top-strip"><span>UNIT // RP-06</span><span>READY // P6</span></div>
+                                        <div class="char-portrait-frame tilted-pet-frame">
+                                            <div class="char-scan" aria-hidden="true"></div>
+                                            <img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 320 180'><rect width='320' height='180' fill='%231B2936'/><rect x='95' y='48' width='130' height='92' rx='28' fill='%235B86A6'/><circle cx='138' cy='92' r='8' fill='%23141414'/><circle cx='182' cy='92' r='8' fill='%23141414'/></svg>" alt="Compañero turbo 06">
+                                        </div>
+                                        <div class="char-details">
+                                            <div class="char-class-tag">[ BOOST &amp; CHISPAS ]</div>
+                                            <h4>COMPAÑERO 06</h4>
+                                            <p class="char-bio">Aporta energía extra en cada sprint creativo.</p>
                                         </div>
                                     </article>
                                 </div>
@@ -536,42 +569,69 @@
                             <button type="button" class="roster-dot is-active" data-pet-index="0">01</button>
                             <button type="button" class="roster-dot" data-pet-index="1">02</button>
                             <button type="button" class="roster-dot" data-pet-index="2">03</button>
+                            <button type="button" class="roster-dot" data-pet-index="3">04</button>
+                            <button type="button" class="roster-dot" data-pet-index="4">05</button>
+                            <button type="button" class="roster-dot" data-pet-index="5">06</button>
                         </div>
 
-                        <!-- AFICIONES CON IMAGEN Y ANIMACIÓN HUD -->
+                        <!-- AFICIONES INTERACTIVAS CON ANIMACIÓN AL PULSAR -->
                         <div class="extra-about-block">
                             <div class="hobbies-grid">
-                                <article class="hobby-card hobby-purple touch-card">
+                                <!-- 1. DIBUJO: PINCEL PINTANDO -->
+                                <article class="hobby-card hobby-purple touch-card" data-hobby="draw" tabindex="0" role="button" aria-pressed="false">
                                     <div class="hobby-shine" aria-hidden="true"></div>
                                     <div class="hobby-img-wrap">
-                                        <img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 220'><rect width='400' height='220' fill='%231B142C'/><circle cx='300' cy='65' r='55' fill='%237B4BB1' opacity='0.55'/><path d='M45 175 Q140 55 230 140 T365 65' stroke='%23E5B239' stroke-width='5' fill='none' stroke-linecap='round'/><circle cx='120' cy='115' r='16' fill='%23E68A2E'/></svg>" alt="Ilustración y dibujo">
+                                        <svg class="hobby-draw-svg" viewBox="0 0 360 140" aria-hidden="true">
+                                            <rect width="360" height="140" fill="#1B142C" />
+                                            <path class="draw-stroke" d="M28 106 Q105 22 180 78 T332 42" fill="none" stroke="#E5B239" stroke-width="5" stroke-linecap="round" />
+                                            <g class="brush-rig">
+                                                <line x1="0" y1="0" x2="26" y2="-26" stroke="#FFFFFF" stroke-width="6" stroke-linecap="round" />
+                                                <polygon points="0,0 10,-6 6,-10" fill="#E68A2E" />
+                                            </g>
+                                        </svg>
                                         <span class="hobby-scan" aria-hidden="true"></span>
                                     </div>
-                                    <span class="hobby-tag">HOBBY // 01</span>
+                                    <span class="hobby-tag">HOBBY // 01 — PULSA PARA PINTAR</span>
                                     <h5>DIBUJO</h5>
-                                    <p>Bocetos, tinta y composición para entrenar la mirada visual.</p>
+                                    <p>Bocetos, tinta y composición con pincel animado.</p>
                                 </article>
 
-                                <article class="hobby-card hobby-orange touch-card">
+                                <!-- 2. VIDEOJUEGOS: MARCIANITOS ARCADE -->
+                                <article class="hobby-card hobby-orange touch-card" data-hobby="arcade" tabindex="0" role="button" aria-pressed="false">
                                     <div class="hobby-shine" aria-hidden="true"></div>
                                     <div class="hobby-img-wrap">
-                                        <img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 220'><rect width='400' height='220' fill='%23151B2B'/><rect x='55' y='50' width='290' height='120' rx='22' fill='%2325314D' stroke='%23E68A2E' stroke-width='4'/><circle cx='125' cy='110' r='22' fill='%23E5B239'/><circle cx='275' cy='95' r='10' fill='%237B4BB1'/><circle cx='298' cy='122' r='10' fill='%235B86A6'/></svg>" alt="Videojuegos y HUD">
+                                        <div class="arcade-stage" aria-hidden="true">
+                                            <div class="arcade-invaders">
+                                                <span class="invader">👾</span>
+                                                <span class="invader">👾</span>
+                                                <span class="invader">👾</span>
+                                                <span class="invader">👾</span>
+                                            </div>
+                                            <div class="arcade-laser"></div>
+                                            <div class="arcade-ship">🚀</div>
+                                            <div class="arcade-boom">💥</div>
+                                        </div>
                                         <span class="hobby-scan" aria-hidden="true"></span>
                                     </div>
-                                    <span class="hobby-tag">HOBBY // 02</span>
+                                    <span class="hobby-tag">HOBBY // 02 — PULSA MODO ARCADE</span>
                                     <h5>VIDEOJUEGOS</h5>
-                                    <p>HUDs, ritmo y mecánicas que inspiran cómo diseño interfaces.</p>
+                                    <p>HUDs, ritmo y marcianitos arcade disparando.</p>
                                 </article>
 
-                                <article class="hobby-card hobby-blue touch-card">
+                                <!-- 3. FOTOGRAFÍA: FLASH + POLAROID -->
+                                <article class="hobby-card hobby-blue touch-card" data-hobby="photo" tabindex="0" role="button" aria-pressed="false">
                                     <div class="hobby-shine" aria-hidden="true"></div>
                                     <div class="hobby-img-wrap">
-                                        <img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 220'><rect width='400' height='220' fill='%2314202B'/><rect x='60' y='45' width='120' height='130' fill='%235B86A6' opacity='0.8'/><rect x='200' y='45' width='140' height='60' fill='%23E5B239' opacity='0.85'/><rect x='200' y='120' width='140' height='55' fill='%237B4BB1' opacity='0.85'/></svg>" alt="Diseño visual y sistemas">
+                                        <div class="photo-flash" aria-hidden="true"></div>
+                                        <div class="polaroid-card" aria-hidden="true">
+                                            <img src="img/avatar.png" alt="Captura Polaroid">
+                                            <span>SNAP // 2026</span>
+                                        </div>
                                         <span class="hobby-scan" aria-hidden="true"></span>
                                     </div>
-                                    <span class="hobby-tag">HOBBY // 03</span>
-                                    <h5>DISEÑO</h5>
-                                    <p>Tipografía, color y sistemas modulares con mucho detalle.</p>
+                                    <span class="hobby-tag">HOBBY // 03 — PULSA PARA FOTO</span>
+                                    <h5>FOTOGRAFÍA</h5>
+                                    <p>Instantes con flash y revelado Polaroid al instante.</p>
                                 </article>
                             </div>
                         </div>
