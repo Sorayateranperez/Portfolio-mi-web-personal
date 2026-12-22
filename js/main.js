@@ -12,22 +12,41 @@ document.querySelectorAll('a[href^="#"]').forEach((anchor) => {
     });
 });
 
-// 2. Tilt 3D en tarjeta avatar (escritorio)
-const idCard = document.querySelector('.id-card-outer');
+// 2. Tilt 3D en tarjeta avatar (PC con ratón + móvil con dedo)
+const idCard = document.querySelector('.hero-tilt-card');
 const heroRight = document.querySelector('.hero-right');
 if (idCard && heroRight) {
+    const applyTilt = (clientX, clientY) => {
+        const rect = idCard.getBoundingClientRect();
+        const rotateX = ((clientY - rect.top - rect.height / 2) / (rect.height / 2)) * -11;
+        const rotateY = ((clientX - rect.left - rect.width / 2) / (rect.width / 2)) * 11;
+        idCard.style.transform = `rotateX(${rotateX}deg) rotateY(${rotateY}deg) scale(1.03)`;
+    };
+
     heroRight.addEventListener('mousemove', (e) => {
         if (window.innerWidth <= 768) return;
-        const rect = idCard.getBoundingClientRect();
-        const rotateX = ((e.clientY - rect.top - rect.height / 2) / (rect.height / 2)) * -8;
-        const rotateY = ((e.clientX - rect.left - rect.width / 2) / (rect.width / 2)) * 8;
-        idCard.style.transform = `rotateX(${rotateX}deg) rotateY(${rotateY}deg) scale(1.02)`;
+        applyTilt(e.clientX, e.clientY);
     });
     heroRight.addEventListener('mouseleave', () => { idCard.style.transform = ''; });
+
+    idCard.addEventListener('pointerdown', (e) => {
+        idCard.classList.add('is-touched');
+        applyTilt(e.clientX, e.clientY);
+    }, { passive: true });
+    idCard.addEventListener('pointermove', (e) => {
+        if (!idCard.classList.contains('is-touched')) return;
+        applyTilt(e.clientX, e.clientY);
+    }, { passive: true });
+    const resetTilt = () => {
+        idCard.classList.remove('is-touched');
+        idCard.style.transform = '';
+    };
+    idCard.addEventListener('pointerup', resetTilt, { passive: true });
+    idCard.addEventListener('pointercancel', resetTilt, { passive: true });
 }
 
-// 3. Arrastrar/mover tarjetas con el dedo o ratón + activar animaciones táctiles
-document.querySelectorAll('.touch-card').forEach((card) => {
+// 3. Arrastrar/mover tarjetas con el dedo o ratón
+document.querySelectorAll('.touch-card:not(.hero-tilt-card)').forEach((card) => {
     let startX = 0;
     let active = false;
 
@@ -52,13 +71,34 @@ document.querySelectorAll('.touch-card').forEach((card) => {
         card.classList.remove('is-dragging', 'is-touched');
         card.style.removeProperty('--drag-x');
     };
-
     card.addEventListener('pointerup', release, { passive: true });
     card.addEventListener('pointercancel', release, { passive: true });
     card.addEventListener('pointerleave', release, { passive: true });
 });
 
-// 4. Scramble en títulos de proyectos
+// 4. Animaciones al pulsar en Dibujo, Videojuegos y Fotografía
+document.querySelectorAll('.hobby-card').forEach((card) => {
+    const triggerFx = () => {
+        card.classList.remove('is-active-fx');
+        void card.offsetWidth;
+        card.classList.add('is-active-fx');
+        card.setAttribute('aria-pressed', 'true');
+        clearTimeout(card.fxTimer);
+        card.fxTimer = setTimeout(() => {
+            card.classList.remove('is-active-fx');
+            card.setAttribute('aria-pressed', 'false');
+        }, 2600);
+    };
+    card.addEventListener('click', triggerFx);
+    card.addEventListener('keydown', (e) => {
+        if (e.key === 'Enter' || e.key === ' ') {
+            e.preventDefault();
+            triggerFx();
+        }
+    });
+});
+
+// 5. Scramble en títulos de proyectos
 const chars = 'ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789//_#';
 document.querySelectorAll('.dossier-wrapper').forEach((card) => {
     const title = card.querySelector('.dossier-content h3');
@@ -79,7 +119,7 @@ document.querySelectorAll('.dossier-wrapper').forEach((card) => {
     });
 });
 
-// 5. Onda por letra en nombre del perfil
+// 6. Onda por letra en nombre del perfil
 const profileWaveName = document.getElementById('profileWaveName');
 const aboutMain = document.querySelector('.about-main-wrapper');
 if (profileWaveName) {
@@ -109,7 +149,7 @@ if (profileWaveName) {
     profileWaveName.addEventListener('click', triggerWave);
 }
 
-// 6. Slider infinito para Stack
+// 7. Slider infinito para Stack
 const stackSlider = document.getElementById('stackSlider');
 if (stackSlider) {
     const baseCards = Array.from(stackSlider.children);
@@ -132,7 +172,7 @@ if (stackSlider) {
     stackSlider.addEventListener('scroll', normalizeLoop, { passive: true });
 }
 
-// 7. Cilindro 3D de mascotas + swipe táctil
+// 8. Cilindro 3D de 6 mascotas + swipe táctil
 const charSheets = Array.from(document.querySelectorAll('.char-sheet'));
 const rosterDots = Array.from(document.querySelectorAll('.roster-dot'));
 const petCounter = document.getElementById('petCounter');
@@ -155,7 +195,7 @@ function updateCylinder(index) {
     });
 
     rosterDots.forEach((dot, i) => dot.classList.toggle('is-active', i === currentPetIdx));
-    if (petCounter) petCounter.textContent = `[ K9 0${currentPetIdx + 1} / 0${total} ]`;
+    if (petCounter) petCounter.textContent = `[ UNIT 0${currentPetIdx + 1} / 0${total} ]`;
 }
 updateCylinder(0);
 
@@ -178,7 +218,7 @@ if (cylinderViewport) {
     }, { passive: true });
 }
 
-// 8. Escaneo multicolor al bajar por la web
+// 9. Escaneo multicolor al bajar por la web
 const revealItems = document.querySelectorAll('.reveal-item');
 if ('IntersectionObserver' in window) {
     const isMobile = window.innerWidth <= 768;
@@ -199,7 +239,7 @@ if ('IntersectionObserver' in window) {
     revealItems.forEach((el) => el.classList.add('is-visible'));
 }
 
-// 9. Formulario de contacto
+// 10. Formulario de contacto
 const contactForm = document.getElementById('contactForm');
 const formFeedback = document.getElementById('formFeedback');
 if (contactForm && formFeedback) {
