@@ -23,12 +23,10 @@ if (idCard && heroRight) {
         const rotateY = ((e.clientX - rect.left - rect.width / 2) / (rect.width / 2)) * 8;
         idCard.style.transform = `rotateX(${rotateX}deg) rotateY(${rotateY}deg) scale(1.02)`;
     });
-    heroRight.addEventListener('mouseleave', () => {
-        idCard.style.transform = '';
-    });
+    heroRight.addEventListener('mouseleave', () => { idCard.style.transform = ''; });
 }
 
-// 3. Arrastrar/mover tarjetas con el dedo o ratón
+// 3. Arrastrar/mover tarjetas con el dedo o ratón + activar animaciones táctiles
 document.querySelectorAll('.touch-card').forEach((card) => {
     let startX = 0;
     let active = false;
@@ -111,7 +109,7 @@ if (profileWaveName) {
     profileWaveName.addEventListener('click', triggerWave);
 }
 
-// 6. Slider infinito para Stack (vuelve al principio/final al llegar al límite)
+// 6. Slider infinito para Stack
 const stackSlider = document.getElementById('stackSlider');
 if (stackSlider) {
     const baseCards = Array.from(stackSlider.children);
@@ -157,7 +155,7 @@ function updateCylinder(index) {
     });
 
     rosterDots.forEach((dot, i) => dot.classList.toggle('is-active', i === currentPetIdx));
-    if (petCounter) petCounter.textContent = `[ PLAYER 0${currentPetIdx + 1} / 0${total} ]`;
+    if (petCounter) petCounter.textContent = `[ K9 0${currentPetIdx + 1} / 0${total} ]`;
 }
 updateCylinder(0);
 
